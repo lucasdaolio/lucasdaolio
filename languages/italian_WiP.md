@@ -5,8 +5,21 @@
 "Lui" and "Lei" first letter are always uppercase.\
 Some jobs ends with "e" when not follow by the person name (E.g.: Dottore, Dottor Rans).\
 "di" is prossessive pronoun (E.g.: Sono di Genova).
-"l'" is a article used before vowel or semi-vowerl of a single subject, "il", "la", "un", "una" is article for words starting with consonant while "lo", "la", "uno", "una" is for words starting with "s" + consonant
-"Abito a Bologna" means where it lives while "... in ..." means nacionality
+"l'" is a article used before vowel or semi-vowerl of a single subject, "il", "la", "un", "una" is article for words starting with consonant while "lo", "la", "uno", "una" is for words starting with "s" + consonant.\
+"Abito a Bologna" means where it lives while "... in ..." means nacionality.\
+
+"Tutti" will be follow by article
+
+Near past use "avere" or "assere" in p. partiple. verbs with "-are", "-ere", and "-ire" turns into "-ato", "-uto", "-ito" respecfully. usually "avere" is used and "essere" is related to movement.\
+Irregular verb:
+Essere
+Rimanere
+Venire
+Fare
+Leggere
+Mettere
+prendere
+vedere
 
 ## Vocabulary
 
@@ -62,7 +75,11 @@ Sapere: to know
 Straversa: exist
 Spiaggia: beach
 Nuvoloso: cloudy
-all´aperto: outdoors
+All´aperto: outdoors
+Prendere: to take
+Leggere: To read
+Mettere: To put it
+Vedere: To see
 
 ## Nuovo espresso answers
 
@@ -86,7 +103,6 @@ A, c, b, d
 ti presenti: Buongiorno, sono <name>.\
 chiedi il nome (con il Lei): Lei è <name>.\
 chiedi il nome (con il tu): Tu sei <name>.\
-
 
 ##### 03 piaceri
 
@@ -630,17 +646,73 @@ Ho passato.\
 Ho fatto.\
 Ho passato.
 
-#### 04 Il passato prossimo
+##### 04 Il passato prossimo
 
-Avere, ho avato.\
+Avere, ho avuto.\
 Visitare, ho visitato.\
 Camminare, ho camminato.\
-essere
-.\
+Pranzare ho pransato.
 
-dormire, ho dormito.\
+essere, sono stato.
 
-Pranzo, ho pranzato.\
+dormire, ho dormito.
 
-andare, sono andata
-Fare, ho fatto
+Pranzo, ho pranzato.
+
+andare, sono andata.
+
+Fare, ho fatto.
+
+##### 05 Che cosa hanno fatto
+
+##### 06 Bingo
+
+##### 07 Saluti da...
+
+##### 08 E domenica...
+
+È andata a fare una passeggiata
+
+##### 09 Il passao prossimo irregolare
+
+Ho preso.\
+Leggere.\
+Ho messo.\
+Vedere.\
+Sono rimasto.\
+vengo.
+
+##### 10 Che cosa hanno fatto
+
+##### 11 Quando è stata l'ultima volta che
+
+##### 12 Una settimana in Toscana
+
+S.Gimignano, Siena, Volterra, Punta ala, Montalcino, Pienza.
+
+#### 07 Andiamo in vacanza, grammatica
+
+##### 01 Fa freddo
+
+A2, b3, c1, d3.
+
+##### 02 Che tempo fa
+
+A1, b2.
+
+##### 03 Previsioni del tempo
+
+##### 04 E com´è oggi il tempo da te
+
+#### 07 Andiamo in vacanza, videocorso
+
+##### 01 Prima di guardare...
+
+##### 02 Forma le frasi al passato prossimo
+
+##### 03 Guarda l´episodio e indica se le frasi sono vere
+
+##### 04 Leggi alcune frasi...
+
+##### 05 Osserva i fotogrammi...
+
