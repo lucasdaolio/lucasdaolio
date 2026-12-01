@@ -74,12 +74,25 @@ Dovere: shall
 Sapere: to know
 Straversa: exist
 Spiaggia: beach
-Nuvoloso: cloudy
-All´aperto: outdoors
-Prendere: to take
+Nuvoloso: Cloudy
+All´aperto: Outdoors
+Prendere: To take
 Leggere: To read
 Mettere: To put it
 Vedere: To see
+Etto:
+Chilo: Kilo
+Pacco: Bag
+Stagionatto: Seasoned
+Estate: Summer
+Resto: Rest
+Prodotto: Product
+Macinada: Grinded
+Affettata: sliced
+Burro: Butter
+Fragole: Strawberry
+Giusto: Right
+Sbagliato: Wrong
 
 ## Nuovo espresso answers
 
@@ -716,3 +729,40 @@ A1, b2.
 
 ##### 05 Osserva i fotogrammi...
 
+#### 08 Sapiru d´Italia
+
+##### 01 La mia stagione preferita
+
+##### 02 Alimentari
+
+##### 03 Il memory dei prodotti
+
+##### 04 Fare la spesa
+
+3, 1, 2.\
+panini, rizo, bistecci, carne macinata, patate, pesche.
+
+##### 05 Cosa hai comprato
+
+##### 06 In un negozio di alimentari
+
+Matadella, parmigiano, stagionato, yogurt.\
+la, lo, ne, le.
+
+##### 07 In un negozio
+
+##### 08 La risosta giusta
+
+Due etti di mortadella, Nientáltro, grazie, Si, perfetto!, Mezzo Chilo.
+
+##### 09 Fra negoziane e cliente
+
+##### 10 Mozarella, aceto balsamico e
+
+##### 11 In Italia si fa cosi
+
+##### 12 Regole per ...
+
+##### 13 Come si fa il ragú?
+
+##### 14 Non soslo pizza
