@@ -729,13 +729,18 @@ A1, b2.
 
 ##### 05 Osserva i fotogrammi...
 
-#### 08 Sapiru d´Italia
+#### 08 Sapiru d´Italia, communicazione
 
 ##### 01 La mia stagione preferita
 
 ##### 02 Alimentari
 
 ##### 03 Il memory dei prodotti
+
+1 Panini, 2 Biscotti, 3 Riso, 4 Cocomero, 5 Castagne, 6 Bistecche.\
+7 Carne Macinada, 8 Patate, 9 Ciliege, 10 Pesche, 11 Carote, 12 Zuchero, 13 Uova.\
+14 Pepperoni, 15 Salame, 16 Pesce, 17 Burro, 18 Miele, 19 Aglio, 20 Proscuitto.\
+21 Fragole, 22 Cipolla, 23 Formaggio, 24 Arance, 25 Pomodori, 26 Uva.
 
 ##### 04 Fare la spesa
 
@@ -765,4 +770,22 @@ Due etti di mortadella, Nientáltro, grazie, Si, perfetto!, Mezzo Chilo.
 
 ##### 13 Come si fa il ragú?
 
+Cipolla, pescetinni.\
+Carne macinata.\
+Vino.\
+Pomodori, pepe.\
+due ori.
+
 ##### 14 Non soslo pizza
+
+#### 08 Sapiru d´Italia, grammatica
+
+##### 01 Quant'è
+
+Ventinove euro e trenta, settanta centesimi.
+
+##### 02 Ecco il resto
+
+#### 08 Sapiru d´Italia, videocorso
+
+##### 01 Prima di guardare...
