@@ -789,3 +789,35 @@ Ventinove euro e trenta, settanta centesimi.
 #### 08 Sapiru d´Italia, videocorso
 
 ##### 01 Prima di guardare...
+
+prosciotto
+
+##### 02 Prima di guardare...
+
+1a, 2d, 3c
+
+##### 03 Guarda il video...
+
+##### 04 Collega le frasi ai fotogrammi
+
+Federico: Ha una lista per la spesa; chiede cosa de fare con il prosciutto
+Salumiere: Chiete una ricetta; dà una ricetta; chiede quanti pomodori comprare
+
+##### 05 Osservai fotogrammi...
+
+1b, 2a
+
+##### 06 Il salumiere...
+
+Panino 1: prosciutto, olive, pecorino
+Panino 2: cuocere, peperoni, melanzana, taglia pomodoro, aggiunte, olivo extra vegine d'oliva
+
+#### 09 Vita quotidiana, grammatica
+
+##### 01 Chi è
+
+1b, 2e, 3a, 4c, 5d
+
+##### 02 Lavoro o scuola
+
+##### 03 Il grande giorno
