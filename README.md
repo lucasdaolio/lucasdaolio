@@ -13,6 +13,7 @@
 - Brazilian_Portuguese: Native
 - English: Fluent
 - Japanese: Basic
+- Italian: Basic
 
 ### Programing
 
@@ -26,7 +27,7 @@
 - Swagger: Basic
 - Postman: Basic
 
-### Automation testin
+### Automation testing
 
 - Cypress: Moderate
 - Selenium: Moderate
