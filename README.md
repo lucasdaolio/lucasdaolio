@@ -1,4 +1,4 @@
-## Hello there 🧔‍♂️
+## Hello there ✍️
 
 😊 I'm Lucas, a QA senior localized on Brazil (-3 GTM).\
 👓 I very skilled on testing, documentation and english, I even have a tech graduation and BSTQB certificate.\
